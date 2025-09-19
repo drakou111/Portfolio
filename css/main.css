@@ -1,0 +1,271 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background-color: #0d0d0d;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+a {
+  color: #0ff;
+  text-decoration: none;
+  transition: color 0.2s, text-shadow 0.2s;
+}
+
+a:hover {
+  color: #fff;
+  text-shadow: 0 0 5px #0ff;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav a {
+  margin-right: 1.5rem;
+  font-weight: 500;
+}
+
+.lang_toggle {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.lang_btn {
+  background: transparent;
+  border: 1px solid #333;
+  color: #aaa;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  font-size: x-large;
+}
+
+.lang_btn:hover {
+  background: #0ff1;
+  border-color: #0ff;
+  color: #0ff;
+}
+
+.lang_btn[aria-selected="true"] {
+  background: #0ff2;
+  border-color: #0ff;
+  color: #fff;
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  margin-bottom: 4rem;
+}
+
+h1, h2, h3 {
+  color: #fff;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 5px #0ff2;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: #ccc;
+}
+
+.footer {
+  background: #111;
+  border-top: 1px solid #222;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.footer p {
+  margin: 0;
+}
+
+#about {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #0ff;
+}
+
+.about-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0ff;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+}
+
+#about p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #ddd;
+  text-align: center;
+  max-width: 600px;
+}
+
+@media (min-width: 700px) {
+  .about-container {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  #about p {
+    text-align: left;
+  }
+}
+
+.project {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 10px #0ff3;
+}
+
+.project-type {
+  display: inline-block;
+  background-color: #222;
+  color: #0ff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin: 4px 0 8px 0;
+  letter-spacing: 0.5px;
+}
+
+.project-img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.skill {
+  margin: 1rem 0;
+}
+
+.skill span {
+  display: inline-block;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.skill-bar {
+  background: #222;
+  border-radius: 6px;
+  height: 16px;
+  overflow: hidden;
+  position: relative;
+}
+
+.skill-level {
+  background: linear-gradient(90deg, #0ff, #09f);
+  height: 100%;
+  text-align: right;
+  padding-right: 0.5rem;
+  font-size: 0.75rem;
+  color: #000;
+  font-weight: bold;
+  border-radius: 6px;
+  box-shadow: 0 0 8px #0ff6;
+}
+
+.skills-subtitle {
+  margin-top: 2rem;
+  color: #aaa;
+}
+
+.skills-sub {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.sub-skill {
+  background: #111;
+  border: 1px solid #0ff6;
+  border-radius: 20px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  color: #0ff;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sub-skill:hover {
+  background: #0ff2;
+  color: #fff;
+}
+
+.icon-heart {
+  width: 16px;
+  height: 16px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.contact-buttons button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 2px solid #0ff;
+  color: #0ff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.contact-buttons button img {
+  width: 20px;
+  height: 20px;
+  filter: invert(75%) sepia(100%) saturate(500%) hue-rotate(180deg);
+}
+
+.contact-buttons button:hover img {
+  filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg);
+}
