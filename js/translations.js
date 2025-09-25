@@ -11,7 +11,7 @@ const translations = {
     projects_title: "Projects",
 
     skills_title: "Skills",
-    skills_intro: "Here are some of my most notable skills. The heart icon signifies the languages that I love working with the most.",
+    skills_intro: "Here are some of my most notable skills. The bar indicates my experience level, and the heart icons signifies the languages that I love working with the most.",
     skills_subtitle: "But also...",
 
     contact_title: "Contact",
@@ -64,9 +64,8 @@ const translations = {
     about_intro: `Bonjour — je suis Samuel Potvin, développeur au Québec passionné par le développement logiciel. Mes principaux centres d'intérêt sont la pensée algorithmique — face à un problème, j'aime trouver la manière la plus efficace de le résoudre. Je suis aussi attiré par la simulation et la visualisation des données pour mieux comprendre un problème sous tous ses angles.<br><br>En dehors de cela, j'apprécie le développement de jeux, web et mobile.`,
 
     projects_title: "Projets",
-
     skills_title: "Compétences",
-    skills_intro: "Voici quelques-unes de mes compétences les plus notables. L'icône en forme de cœur indique les langages que je préfère utiliser.",
+    skills_intro: "Voici quelques-unes de mes compétences les plus notables. La barre représente mon expérience, et l'icône en forme de coeur indique les langages que je préfère utiliser.",
     skills_subtitle: "Mais aussi...",
 
     contact_title: "Contact",
